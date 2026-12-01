@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freeness × Mkhalet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playpen+Sans+Arabic:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--mauve:#6E4FA0;--lilac:#EDE9F7;--lil2:#B9A7FF;--yellow:#F5E7A1;--ink:#1E1B24;--mute:#6b6475;--fv:#2702C2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Playpen Sans Arabic",system-ui,sans-serif;color:var(--ink);min-height:100vh;display:flex;justify-content:center;padding:36px 18px;
+ background:var(--lilac) radial-gradient(var(--lil2) 1.5px,transparent 1.5px) 0 0/26px 26px}
+.wrap{width:100%;max-width:480px}
+header{display:flex;align-items:center;justify-content:center;gap:14px;direction:ltr}
+header .mk{width:84px}
+header .x{font-size:24px;color:var(--fv);font-weight:800}
+header .fr{height:44px}
+.card{background:#fff;border-radius:26px;padding:26px 22px;margin-top:24px;box-shadow:0 14px 34px rgba(39,2,194,.14)}
+h1{font-size:25px;text-align:center;line-height:1.6}
+h1 mark{background:var(--yellow);border-radius:10px;padding:0 10px;color:var(--ink)}
+.sub{text-align:center;color:var(--mute);font-size:15px;margin-top:8px;line-height:1.8}
+.btns{display:grid;gap:14px;margin-top:22px}
+.btn{display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:18px;font-family:inherit;font-size:18px;font-weight:700;text-decoration:none;color:#fff;background:var(--fv);box-shadow:0 5px 0 #18017a;transition:transform .15s ease}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #18017a}
+.btn .ic{background:#fff;color:var(--fv);width:38px;height:38px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;font-size:20px;flex:none}
+.btn .lb{flex:1;text-align:right}
+.btn .ar{opacity:.7}
+.btn.site{background:#fff;color:var(--fv);border:2px solid var(--fv);box-shadow:0 5px 0 var(--lil2)}
+.btn.site .ic{background:var(--lilac)}
+.note{margin-top:18px;background:var(--lilac);border-radius:16px;padding:12px 16px;font-size:15px;line-height:1.8;text-align:center}
+.follow{padding:20px 18px}
+.ft{text-align:center;font-weight:700;font-size:17px}
+.igs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;direction:ltr}
+.igb{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px;border-radius:16px;text-decoration:none;font-weight:700;font-size:15px;font-family:inherit}
+.igb img{height:30px;width:30px;object-fit:contain;background:#fff;border-radius:9px;padding:2px}
+.mkb{background:var(--mauve);color:#fff;box-shadow:0 4px 0 #4f3577}
+.frb{background:var(--fv);color:#fff;box-shadow:0 4px 0 #18017a}
+.ig{display:block;text-align:center;margin-top:22px;color:var(--mauve);font-weight:700;text-decoration:none;font-size:15px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img class="mk" src="mkhalet.png" alt="Mkhalet">
+    <div class="x">×</div>
+    <img class="fr" src="freeness.png" alt="Freeness">
+  </header>
+
+  <div class="card">
+    <h1>خدمة جديدة <mark>وإنت بحذا عرفك</mark> 🤫</h1>
+    <p class="sub">اختار الـ téléphone متاعك وحمّل Freeness 👇</p>
+    <div class="btns">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=freeness.tn.app" target="_blank" rel="noopener"><span class="ic">▶</span><span class="lb">Android · Google Play</span><span class="ar">←</span></a>
+      <a class="btn" href="https://apps.apple.com/tn/app/freeness/id6812044534" target="_blank" rel="noopener"><span class="ic">🍏</span><span class="lb">iPhone · App Store</span><span class="ar">←</span></a>
+      <a class="btn site" href="https://freeness.tn/" target="_blank" rel="noopener"><span class="ic">🌐</span><span class="lb">Site freeness.tn</span><span class="ar">←</span></a>
+    </div>
+    <p class="note">تنجّم تبدا بلاش، وما يلزمكش حتّى CV باش تبدا 💜</p>
+  </div>
+
+  <div class="card follow">
+    <p class="ft">تابع مخلّط و Freeness على Instagram 💜</p>
+    <div class="igs">
+      <a class="igb mkb" href="https://www.instagram.com/mkhalet_/" target="_blank" rel="noopener"><img src="mkhalet.png" alt=""><span>@mkhalet_</span></a>
+      <a class="igb frb" href="https://www.instagram.com/freeness.tn" target="_blank" rel="noopener"><img src="freeness-icon.png" alt=""><span>@freeness.tn</span></a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
