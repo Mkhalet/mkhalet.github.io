@@ -21,7 +21,7 @@ h2 b { display: inline-flex; width: 9mm; height: 9mm; border-radius: 50%; backgr
 .row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 5mm; align-items: stretch; }
 .ex { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; }
 .ex a { display: block; text-decoration: none; color: #6E4FA0; text-align: center; font-size: 8.5pt; font-weight: 700; }
-.ex img { width: 100%; height: 55mm; object-fit: cover; border-radius: 3mm; display: block; margin-bottom: 1.2mm; }
+.ex img { width: 100%; height: 50mm; object-fit: cover; border-radius: 3mm; display: block; margin-bottom: 1.2mm; }
 .packs { display: flex; flex-direction: column; gap: 2.2mm; justify-content: center; }
 .pk { display: flex; align-items: center; justify-content: space-between; border-radius: 3.5mm; padding: 2.6mm 4mm; background: #FAF3D7; border: .4mm solid #E6DDF0; }
 .pk.mid { background: #6E4FA0; color: #fff; border-color: #6E4FA0; }
@@ -44,12 +44,14 @@ h3 { font-family: "Playpen"; font-weight: 800; font-size: 15pt; margin: 0 0 2.5m
 .end { display: flex; align-items: center; gap: 5mm; }
 .end img { width: 26mm; }
 .end p { margin: 0; font-family: "Playpen"; font-weight: 700; font-size: 13pt; color: #1E1B24; line-height: 1.5; }
-.pg:first-child .ex img { height: 64mm; }
+.pg:first-child .ex img { height: 52mm; }
 .lat { font-family: "Comic Sans MS"; direction: ltr; unicode-bidi: isolate; }
 .desc, .incl, .note, .pk .n { line-height: 1.75; }
 h1 { font-size: 29pt; }
 .bonus { grid-column: 1 / -1; background: #F5E7A1; border-radius: 3mm; padding: 2mm 3.5mm; font-weight: 700; }
 .bonus::before { content: "🎁" !important; }
+.pkname { display: block; font-size: 11pt; font-weight: 700; color: #55525E; margin-top: .5mm; }
+h2 .tag { font-family: "Comic Sans MS"; font-size: 9pt; vertical-align: 1.5mm; display: inline-block; }
 
 @media screen {
   html { background: #FAF3D7; }
@@ -81,44 +83,53 @@ h1 { font-size: 29pt; }
   <div class="head">
     <img class="logo" src="logo_white.png">
     <h1>الـ<span class="lat">packs</span> فيديو متاعنا</h1>
-    <p class="sub">فيديوات تخلّي الناس تحبّ تشري حوايجكم. 3 <span class="lat">styles</span> تختاروا منهم، وكل واحد فيه 3 <span class="lat">packs</span> في الشهر.</p>
-    <div class="meta">تاريخ الـ<span class="lat">devis</span>: <span class="lat">07/12/2026</span> · صالح 15 يوم</div>
+    <p class="sub">فيديوات تخلّي الناس تحبّ تشري حوايجكم. 3 <span class="lat">packs</span> في الشهر، من 4 لـ 12 فيديو.</p>
+    <div class="meta">تاريخ الـ<span class="lat">devis</span>: <span class="lat">07/12/2026</span> · صالح 30 يوم</div>
   </div>
   <div class="style">
-    <div class="st"><h2><b>1</b><span class="lat">Showcase produit</span></h2><span class="dur">من 15 لـ 30 ثانية</span></div>
-    <p class="desc">القطعة هي النجمة: <span class="lat">gros plans</span> على القماش والتفاصيل، <span class="lat">transitions</span> فيهم ريتم، وكتيبة تتحرّك. من غير وجه، تنفع برشا للـ<span class="lat">nouveautés</span> والـ<span class="lat">promos</span>.</p>
-    <div class="row"><div class="ex"><a data-goatcounter-click="devis-derja-exemple-1" target="_blank" rel="noopener" href="https://pinterest.com/pin/4714774605523638/"><img src="exemples/showcase_1.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-2" target="_blank" rel="noopener" href="https://pinterest.com/pin/957366833283087625/"><img src="exemples/showcase_2.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-3" target="_blank" rel="noopener" href="https://pinterest.com/pin/1021754234196289547/"><img src="exemples/showcase_3.jpg">شوف المثال</a></div><div class="packs">
-        <div class="pk"><span class="n"><span class="lat">Starter</span><small>4 فيديوات في الشهر</small></span><span class="p">400 <span>DT</span></span></div>
-        <div class="pk mid"><span class="n"><span class="lat">Growth</span><span class="tag">الأكثر طلب</span><small>8 فيديوات في الشهر</small></span><span class="p">800 <span>DT</span></span></div>
-        <div class="pk"><span class="n"><span class="lat">Premium</span><small>12 فيديو في الشهر</small></span><span class="p">1200 <span>DT</span></span></div>
-      </div></div>
+    <div class="st"><h2><b>1</b><span class="lat">Starter</span><span class="pkname"><span class="lat">Motion graphic</span></span></h2><span class="dur">دقيقة ماكس</span></div>
+    <p class="desc">حوايجكم في الواجهة من غير وجه: <span class="lat">gros plans</span>، <span class="lat">transitions</span> فيهم ريتم، وكتيبة و<span class="lat">graphismes</span> يتحرّكو. تنفع برشا للـ<span class="lat">nouveautés</span> والـ<span class="lat">promos</span>.</p>
+    <div class="row">
+      <div class="ex"><a data-goatcounter-click="devis-derja-exemple-1" target="_blank" rel="noopener" href="https://pinterest.com/pin/4714774605523638/"><img src="exemples/showcase_1.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-2" target="_blank" rel="noopener" href="https://pinterest.com/pin/957366833283087625/"><img src="exemples/showcase_2.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-3" target="_blank" rel="noopener" href="https://pinterest.com/pin/1021754234196289547/"><img src="exemples/showcase_3.jpg">شوف المثال</a></div>
+      <div class="packs">
+        <div class="pk"><span class="n">4 فيديوات في الشهر</span><span class="p">400 <span>DT</span></span></div>
+        <div class="pk mid"><span class="n">8 فيديوات في الشهر</span><span class="p">700 <span>DT</span></span></div>
+        <div class="pk"><span class="n">12 فيديو في الشهر</span><span class="p">1000 <span>DT</span></span></div>
+      </div>
+    </div>
   </div>
   <div class="style">
-    <div class="st"><h2><b>2</b><span class="lat">UGC présentatif</span></h2><span class="dur">من 30 لـ 45 ثانية</span></div>
-    <p class="desc">واحدة تلبس القطعة، تحكي عليها بطبيعتها وتوريها من كل جيهة. <span class="lat">Montage</span> فيه حركة، <span class="lat">motion design</span>، وكتيبة تمشي مع الصوت. هذا الـ<span class="lat">format</span> اللي يخلّي الناس تثق أكثر.</p>
-    <div class="row"><div class="ex"><a data-goatcounter-click="devis-derja-exemple-4" target="_blank" rel="noopener" href="https://pinterest.com/pin/122371314869812313/"><img src="exemples/ugc_1.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-5" target="_blank" rel="noopener" href="https://pinterest.com/pin/1032591020824974355/"><img src="exemples/ugc_2.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-6" target="_blank" rel="noopener" href="https://pinterest.com/pin/1196337403315644/"><img src="exemples/ugc_3.jpg">شوف المثال</a></div><div class="packs">
-        <div class="pk"><span class="n"><span class="lat">Starter</span><small>4 فيديوات في الشهر</small></span><span class="p">450 <span>DT</span></span></div>
-        <div class="pk mid"><span class="n"><span class="lat">Growth</span><span class="tag">الأكثر طلب</span><small>8 فيديوات في الشهر</small></span><span class="p">850 <span>DT</span></span></div>
-        <div class="pk"><span class="n"><span class="lat">Premium</span><small>12 فيديو في الشهر</small></span><span class="p">1300 <span>DT</span></span></div>
-      </div></div>
+    <div class="st"><h2><b>2</b><span class="lat">Growth</span><span class="tag">الأكثر طلب</span><span class="pkname"><span class="lat">UGC + motion</span></span></h2><span class="dur">دقيقة ماكس</span></div>
+    <p class="desc">واحدة تلبس القطعة وتحكي عليها بطبيعتها، مع <span class="lat">motion design</span> وكتيبة تمشي مع الصوت. هذا الـ<span class="lat">format</span> اللي يخلّي الناس تثق أكثر.</p>
+    <div class="row">
+      <div class="ex"><a data-goatcounter-click="devis-derja-exemple-4" target="_blank" rel="noopener" href="https://pinterest.com/pin/122371314869812313/"><img src="exemples/ugc_1.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-5" target="_blank" rel="noopener" href="https://pinterest.com/pin/1032591020824974355/"><img src="exemples/ugc_2.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-6" target="_blank" rel="noopener" href="https://pinterest.com/pin/1196337403315644/"><img src="exemples/ugc_3.jpg">شوف المثال</a></div>
+      <div class="packs">
+        <div class="pk"><span class="n">4 فيديوات في الشهر</span><span class="p">500 <span>DT</span></span></div>
+        <div class="pk mid"><span class="n">8 فيديوات في الشهر</span><span class="p">900 <span>DT</span></span></div>
+        <div class="pk"><span class="n">12 فيديو في الشهر</span><span class="p">1300 <span>DT</span></span></div>
+      </div>
+    </div>
   </div>
 </section>
 <section class="pg">
   <div class="style">
-    <div class="st"><h2><b>3</b><span class="lat">Storytelling</span> و <span class="lat">transitions</span></h2><span class="dur">من 45 لـ 60 ثانية</span></div>
-    <p class="desc">حكاية صغيرة على القطعة: برشا <span class="lat">looks</span>، <span class="lat">transitions</span> مبدعة وجوّ سينما. نكتبولكم الـ<span class="lat">script</span> متاع كل فيديو باش نحكيو على الماركة متاعكم.</p>
-    <div class="row"><div class="ex"><a data-goatcounter-click="devis-derja-exemple-7" target="_blank" rel="noopener" href="https://pinterest.com/pin/376683956357159804/"><img src="exemples/storytelling_1.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-8" target="_blank" rel="noopener" href="https://pinterest.com/pin/313211349104727147/"><img src="exemples/storytelling_2.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-9" target="_blank" rel="noopener" href="https://pinterest.com/pin/446911963048169282/"><img src="exemples/storytelling_3.jpg">شوف المثال</a></div><div class="packs">
-        <div class="pk"><span class="n"><span class="lat">Starter</span><small>4 فيديوات في الشهر</small></span><span class="p">550 <span>DT</span></span></div>
-        <div class="pk mid"><span class="n"><span class="lat">Growth</span><span class="tag">الأكثر طلب</span><small>8 فيديوات في الشهر</small></span><span class="p">1000 <span>DT</span></span></div>
-        <div class="pk"><span class="n"><span class="lat">Premium</span><small>12 فيديو في الشهر</small></span><span class="p">1400 <span>DT</span></span></div>
-      </div></div>
+    <div class="st"><h2><b>3</b><span class="lat">Premium</span><span class="pkname"><span class="lat">UGC + motion + storytelling</span></span></h2><span class="dur">دقيقة ماكس</span></div>
+    <p class="desc">الـ<span class="lat">pack</span> الكامل: فيديوات <span class="lat">UGC</span> بالـ<span class="lat">motion design</span>، وزيد فيديوات <span class="lat">storytelling</span> فيها برشا <span class="lat">looks</span>، <span class="lat">transitions</span> مبدعة وجوّ سينما.</p>
+    <div class="row">
+      <div class="ex"><a data-goatcounter-click="devis-derja-exemple-7" target="_blank" rel="noopener" href="https://pinterest.com/pin/376683956357159804/"><img src="exemples/storytelling_1.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-8" target="_blank" rel="noopener" href="https://pinterest.com/pin/313211349104727147/"><img src="exemples/storytelling_2.jpg">شوف المثال</a><a data-goatcounter-click="devis-derja-exemple-9" target="_blank" rel="noopener" href="https://pinterest.com/pin/446911963048169282/"><img src="exemples/storytelling_3.jpg">شوف المثال</a></div>
+      <div class="packs">
+        <div class="pk"><span class="n">4 فيديوات في الشهر</span><span class="p">600 <span>DT</span></span></div>
+        <div class="pk mid"><span class="n">8 فيديوات في الشهر</span><span class="p">1100 <span>DT</span></span></div>
+        <div class="pk"><span class="n">12 فيديو في الشهر</span><span class="p">1550 <span>DT</span></span></div>
+      </div>
+    </div>
   </div>
   <div class="style">
     <h3>شنوّة موجود في كل <span class="lat">pack</span></h3>
-    <div class="incl"><div><span class="lat">Montage</span> محترف</div><div><span class="lat">Motion design</span> وكتيبة تتحرّك</div><div>كتيبة تمشي مع الصوت</div><div><span class="lat">Effets sonores</span> من غير موسيقى</div><div>الـ<span class="lat">formats</span> <span class="lat">9:16</span> و <span class="lat">4:5</span></div><div>زوز <span class="lat">hooks</span> لكل فيديو باش تجرّبوا الـ<span class="lat">pubs</span></div><div>صورة <span class="lat">cover</span> لكل فيديو</div><div>زوز <span class="lat">retouches</span> لكل فيديو</div><div class="bonus">هدية: <span class="lat">voix off</span> طبيعية بصوت إنسان حقيقي، موش بالـ<span class="lat">IA</span></div></div>
+    <div class="incl"><div><span class="lat">Montage</span> محترف</div><div><span class="lat">Motion design</span> وكتيبة تتحرّك</div><div>كتيبة تمشي مع الصوت</div><div><span class="lat">Effets sonores</span> من غير موسيقى</div><div>الـ<span class="lat">formats</span> <span class="lat">9:16</span> و <span class="lat">4:5</span></div><div>كل فيديو دقيقة ماكس</div><div>زوز <span class="lat">hooks</span> لكل فيديو باش تجرّبوا الـ<span class="lat">pubs</span></div><div>صورة <span class="lat">cover</span> لكل فيديو</div><div>زوز <span class="lat">retouches</span> لكل فيديو</div><div class="bonus">هدية: <span class="lat">voix off</span> طبيعية بصوت إنسان حقيقي، موش بالـ<span class="lat">IA</span></div></div>
   </div>
   <div class="note"><b>ملاحظة:</b> التصوير موش داخل في الـ<span class="lat">packs</span>. الفيديوات الخام (<span class="lat">rushs</span>) تبعثوهم إنتوما، وأحنا نتكفّلو بالـ<span class="lat">montage</span> والـ<span class="lat">motion design</span> والكتيبة والـ<span class="lat">sound design</span> وكتيبة الـ<span class="lat">scripts</span>. قبل كل فيديو نبعثولكم <span class="lat">guide</span> صغير للتصوير (شنوّة تصوّروا، الـ<span class="lat">cadrage</span>، الضوء). مدّة التسليم تبدا من نهار توصلنا الـ<span class="lat">rushs</span>.</div>
-  <div class="note y"><b>الشروط:</b> الالتزام شهر وحد ويتجدّد. الخلاص في أوّل كل شهر. الفيديو اللي يفوت الدقيقة فيه زيادة 30 %. الأمثلة توري الـ<span class="lat">style</span> اللي نقصدوه برك، وهوما ملك أصحابهم.</div>
+  <div class="note y"><b>الشروط:</b> الالتزام شهر وحد ويتجدّد. الخلاص في أوّل كل شهر. الأمثلة توري الـ<span class="lat">style</span> اللي نقصدوه برك، وهوما ملك أصحابهم.</div>
   <div class="style end">
     <img src="mascot_camera.png">
     <div>

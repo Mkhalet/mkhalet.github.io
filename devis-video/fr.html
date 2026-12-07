@@ -21,7 +21,7 @@ h2 b { display: inline-flex; width: 9mm; height: 9mm; border-radius: 50%; backgr
 .row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 5mm; align-items: stretch; }
 .ex { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5mm; }
 .ex a { display: block; text-decoration: none; color: #6E4FA0; text-align: center; font-size: 8.5pt; font-weight: 700; }
-.ex img { width: 100%; height: 55mm; object-fit: cover; border-radius: 3mm; display: block; margin-bottom: 1.2mm; }
+.ex img { width: 100%; height: 50mm; object-fit: cover; border-radius: 3mm; display: block; margin-bottom: 1.2mm; }
 .packs { display: flex; flex-direction: column; gap: 2.2mm; justify-content: center; }
 .pk { display: flex; align-items: center; justify-content: space-between; border-radius: 3.5mm; padding: 2.6mm 4mm; background: #FAF3D7; border: .4mm solid #E6DDF0; }
 .pk.mid { background: #6E4FA0; color: #fff; border-color: #6E4FA0; }
@@ -44,9 +44,11 @@ h3 { font-family: "Playpen"; font-weight: 800; font-size: 15pt; margin: 0 0 2.5m
 .end { display: flex; align-items: center; gap: 5mm; }
 .end img { width: 26mm; }
 .end p { margin: 0; font-family: "Playpen"; font-weight: 700; font-size: 13pt; color: #1E1B24; line-height: 1.5; }
-.pg:first-child .ex img { height: 64mm; }
+.pg:first-child .ex img { height: 52mm; }
 .bonus { grid-column: 1 / -1; background: #F5E7A1; border-radius: 3mm; padding: 2mm 3.5mm; font-weight: 700; }
 .bonus::before { content: "🎁" !important; }
+.pkname { display: block; font-size: 11pt; font-weight: 700; color: #55525E; margin-top: .5mm; }
+h2 .tag { font-family: "Comic Sans MS"; font-size: 9pt; vertical-align: 1.5mm; display: inline-block; }
 
 @media screen {
   html { background: #FAF3D7; }
@@ -79,40 +81,32 @@ h3 { font-family: "Playpen"; font-weight: 800; font-size: 15pt; margin: 0 0 2.5m
   <div class="head">
     <img class="logo" src="logo_white.png">
     <h1>Nos packs vidéo</h1>
-    <p class="sub">Des vidéos qui donnent envie d'acheter vos vêtements. Trois styles au choix, chacun en trois packs mensuels.</p>
-    <div class="meta">Devis du 07/12/2026 · Valable 15 jours</div>
+    <p class="sub">Des vidéos qui donnent envie d'acheter vos vêtements. Trois packs mensuels, de 4 à 12 vidéos par mois.</p>
+    <div class="meta">Devis du 07/12/2026 · Valable 30 jours</div>
   </div>
 
   <div class="style">
-    <div class="st"><h2><b>1</b>Showcase produit</h2><span class="dur">15 à 30 secondes</span></div>
-    <p class="desc">La pièce est la star : gros plans sur le tissu et les détails, transitions rythmées, textes animés. Sans visage, idéal pour les nouveautés et les promos.</p>
+    <div class="st"><h2><b>1</b>Starter<span class="pkname">Motion graphic</span></h2><span class="dur">1 min max</span></div>
+    <p class="desc">Vos pièces mises en valeur sans visage : gros plans, transitions rythmées, textes et graphismes animés. Idéal pour les nouveautés et les promos.</p>
     <div class="row">
-      <div class="ex">
-        <a data-goatcounter-click="devis-fr-exemple-1" target="_blank" rel="noopener" href="https://pinterest.com/pin/4714774605523638/"><img src="exemples/showcase_1.jpg">Voir l'exemple</a>
-        <a data-goatcounter-click="devis-fr-exemple-2" target="_blank" rel="noopener" href="https://pinterest.com/pin/957366833283087625/"><img src="exemples/showcase_2.jpg">Voir l'exemple</a>
-        <a data-goatcounter-click="devis-fr-exemple-3" target="_blank" rel="noopener" href="https://pinterest.com/pin/1021754234196289547/"><img src="exemples/showcase_3.jpg">Voir l'exemple</a>
-      </div>
+      <div class="ex"><a data-goatcounter-click="devis-fr-exemple-1" target="_blank" rel="noopener" href="https://pinterest.com/pin/4714774605523638/"><img src="exemples/showcase_1.jpg">Voir l'exemple</a><a data-goatcounter-click="devis-fr-exemple-2" target="_blank" rel="noopener" href="https://pinterest.com/pin/957366833283087625/"><img src="exemples/showcase_2.jpg">Voir l'exemple</a><a data-goatcounter-click="devis-fr-exemple-3" target="_blank" rel="noopener" href="https://pinterest.com/pin/1021754234196289547/"><img src="exemples/showcase_3.jpg">Voir l'exemple</a></div>
       <div class="packs">
-        <div class="pk"><span class="n">Starter<small>4 vidéos / mois</small></span><span class="p">400 <span>DT</span></span></div>
-        <div class="pk mid"><span class="n">Growth<span class="tag">Le plus demandé</span><small>8 vidéos / mois</small></span><span class="p">800 <span>DT</span></span></div>
-        <div class="pk"><span class="n">Premium<small>12 vidéos / mois</small></span><span class="p">1200 <span>DT</span></span></div>
+        <div class="pk"><span class="n">4 vidéos / mois</span><span class="p">400 <span>DT</span></span></div>
+        <div class="pk mid"><span class="n">8 vidéos / mois</span><span class="p">700 <span>DT</span></span></div>
+        <div class="pk"><span class="n">12 vidéos / mois</span><span class="p">1000 <span>DT</span></span></div>
       </div>
     </div>
   </div>
 
   <div class="style">
-    <div class="st"><h2><b>2</b>UGC présentatif</h2><span class="dur">30 à 45 secondes</span></div>
-    <p class="desc">Une personne porte la pièce, en parle naturellement et la montre sous tous les angles. Montage dynamique, motion design et textes synchronisés avec la voix. Le format qui inspire le plus confiance.</p>
+    <div class="st"><h2><b>2</b>Growth<span class="tag">Le plus demandé</span><span class="pkname">UGC + motion</span></h2><span class="dur">1 min max</span></div>
+    <p class="desc">Une personne porte la pièce et en parle naturellement, avec motion design et textes synchronisés avec la voix. Le format qui inspire le plus confiance.</p>
     <div class="row">
-      <div class="ex">
-        <a data-goatcounter-click="devis-fr-exemple-4" target="_blank" rel="noopener" href="https://pinterest.com/pin/122371314869812313/"><img src="exemples/ugc_1.jpg">Voir l'exemple</a>
-        <a data-goatcounter-click="devis-fr-exemple-5" target="_blank" rel="noopener" href="https://pinterest.com/pin/1032591020824974355/"><img src="exemples/ugc_2.jpg">Voir l'exemple</a>
-        <a data-goatcounter-click="devis-fr-exemple-6" target="_blank" rel="noopener" href="https://pinterest.com/pin/1196337403315644/"><img src="exemples/ugc_3.jpg">Voir l'exemple</a>
-      </div>
+      <div class="ex"><a data-goatcounter-click="devis-fr-exemple-4" target="_blank" rel="noopener" href="https://pinterest.com/pin/122371314869812313/"><img src="exemples/ugc_1.jpg">Voir l'exemple</a><a data-goatcounter-click="devis-fr-exemple-5" target="_blank" rel="noopener" href="https://pinterest.com/pin/1032591020824974355/"><img src="exemples/ugc_2.jpg">Voir l'exemple</a><a data-goatcounter-click="devis-fr-exemple-6" target="_blank" rel="noopener" href="https://pinterest.com/pin/1196337403315644/"><img src="exemples/ugc_3.jpg">Voir l'exemple</a></div>
       <div class="packs">
-        <div class="pk"><span class="n">Starter<small>4 vidéos / mois</small></span><span class="p">450 <span>DT</span></span></div>
-        <div class="pk mid"><span class="n">Growth<span class="tag">Le plus demandé</span><small>8 vidéos / mois</small></span><span class="p">850 <span>DT</span></span></div>
-        <div class="pk"><span class="n">Premium<small>12 vidéos / mois</small></span><span class="p">1300 <span>DT</span></span></div>
+        <div class="pk"><span class="n">4 vidéos / mois</span><span class="p">500 <span>DT</span></span></div>
+        <div class="pk mid"><span class="n">8 vidéos / mois</span><span class="p">900 <span>DT</span></span></div>
+        <div class="pk"><span class="n">12 vidéos / mois</span><span class="p">1300 <span>DT</span></span></div>
       </div>
     </div>
   </div>
@@ -120,18 +114,14 @@ h3 { font-family: "Playpen"; font-weight: 800; font-size: 15pt; margin: 0 0 2.5m
 
 <section class="pg">
   <div class="style">
-    <div class="st"><h2><b>3</b>Storytelling et transitions</h2><span class="dur">45 à 60 secondes</span></div>
-    <p class="desc">Une petite histoire autour de la pièce : plusieurs looks, transitions créatives, ambiance cinéma. Nous écrivons le script de chaque vidéo pour raconter votre marque.</p>
+    <div class="st"><h2><b>3</b>Premium<span class="pkname">UGC + motion + storytelling</span></h2><span class="dur">1 min max</span></div>
+    <p class="desc">Le pack complet : vidéos UGC avec motion design, plus des vidéos storytelling avec plusieurs looks, transitions créatives et ambiance cinéma.</p>
     <div class="row">
-      <div class="ex">
-        <a data-goatcounter-click="devis-fr-exemple-7" target="_blank" rel="noopener" href="https://pinterest.com/pin/376683956357159804/"><img src="exemples/storytelling_1.jpg">Voir l'exemple</a>
-        <a data-goatcounter-click="devis-fr-exemple-8" target="_blank" rel="noopener" href="https://pinterest.com/pin/313211349104727147/"><img src="exemples/storytelling_2.jpg">Voir l'exemple</a>
-        <a data-goatcounter-click="devis-fr-exemple-9" target="_blank" rel="noopener" href="https://pinterest.com/pin/446911963048169282/"><img src="exemples/storytelling_3.jpg">Voir l'exemple</a>
-      </div>
+      <div class="ex"><a data-goatcounter-click="devis-fr-exemple-7" target="_blank" rel="noopener" href="https://pinterest.com/pin/376683956357159804/"><img src="exemples/storytelling_1.jpg">Voir l'exemple</a><a data-goatcounter-click="devis-fr-exemple-8" target="_blank" rel="noopener" href="https://pinterest.com/pin/313211349104727147/"><img src="exemples/storytelling_2.jpg">Voir l'exemple</a><a data-goatcounter-click="devis-fr-exemple-9" target="_blank" rel="noopener" href="https://pinterest.com/pin/446911963048169282/"><img src="exemples/storytelling_3.jpg">Voir l'exemple</a></div>
       <div class="packs">
-        <div class="pk"><span class="n">Starter<small>4 vidéos / mois</small></span><span class="p">550 <span>DT</span></span></div>
-        <div class="pk mid"><span class="n">Growth<span class="tag">Le plus demandé</span><small>8 vidéos / mois</small></span><span class="p">1000 <span>DT</span></span></div>
-        <div class="pk"><span class="n">Premium<small>12 vidéos / mois</small></span><span class="p">1400 <span>DT</span></span></div>
+        <div class="pk"><span class="n">4 vidéos / mois</span><span class="p">600 <span>DT</span></span></div>
+        <div class="pk mid"><span class="n">8 vidéos / mois</span><span class="p">1100 <span>DT</span></span></div>
+        <div class="pk"><span class="n">12 vidéos / mois</span><span class="p">1550 <span>DT</span></span></div>
       </div>
     </div>
   </div>
@@ -144,6 +134,7 @@ h3 { font-family: "Playpen"; font-weight: 800; font-size: 15pt; margin: 0 0 2.5m
       <div>Textes synchronisés avec la voix</div>
       <div>Effets sonores sans musique</div>
       <div>Formats 9:16 et 4:5</div>
+      <div>Vidéos d'une minute maximum</div>
       <div>2 accroches par vidéo pour tester vos pubs</div>
       <div>Une couverture par vidéo</div>
       <div>2 retouches par vidéo</div>
@@ -156,7 +147,7 @@ h3 { font-family: "Playpen"; font-weight: 800; font-size: 15pt; margin: 0 0 2.5m
   </div>
 
   <div class="note y">
-    <b>Conditions :</b> engagement d'un mois, renouvelable. Paiement au début de chaque mois. Vidéo de plus de 60 secondes : supplément de 30 %. Les exemples montrent le style visé et appartiennent à leurs créateurs.
+    <b>Conditions :</b> engagement d'un mois, renouvelable. Paiement au début de chaque mois. Les exemples montrent le style visé et appartiennent à leurs créateurs.
   </div>
 
   <div class="style end">
