@@ -199,9 +199,27 @@ h1{font-size:40px}
 .switch{display:flex;justify-content:center;flex-wrap:wrap;gap:4px;align-self:center;background:rgba(255,255,255,.8);backdrop-filter:blur(16px);border-radius:40px;padding:5px}
 .tile,.tile span.s{font-size:14px}.info h2{font-size:17px}.info p{font-size:14px}
 .hero{height:auto;min-height:400px}
-@media(max-width:700px){.hero{min-height:0}.hero .htx{text-align:center;width:auto}.hero .htx h1{font-size:28px!important}.hero .htx h1 span,.hero .htx p.t2 span{display:inline;white-space:normal}.hero .htx p.t2{font-size:17px!important}.hero .logo{margin:0 auto}.info{grid-template-columns:1fr}}
-</style></head><body><section class="pg"><div class="hero"><div class="o1"></div><div class="o2"></div><img class="logo" src="logo_white.png"><img class="stk" src="sticker.jpg">
-<span class="chip" style="right:66mm;top:9mm">✨ Motion</span><span class="chip y" style="right:6mm;top:76mm">🛍️ e-commerce</span><span class="chip" style="right:58mm;top:74mm">🎬 UGC</span>
+@media(max-width:700px){.hero{min-height:0}.hero .htx{text-align:center;width:auto}.hero .htx h1{font-size:28px!important}.hero .htx h1 span{white-space:normal}.hero .htx p.t2 span{display:block;white-space:normal}.switch{gap:2px}.switch .pill{padding:9px 10px;font-size:13px}.pg{overflow:hidden}.hero .htx p.t2{font-size:17px!important}.hero .logo{margin:0 auto}.info{grid-template-columns:1fr}}
+
+@media(max-width:700px){
+.hero .scene{position:relative;height:310px;margin:8px -16px;overflow:hidden}
+.hero .scene .o1,.hero .scene .o2{display:block;position:absolute;left:50%;right:auto;top:50%;translate:-50% -50%}
+.hero .scene .o1{width:300px;height:300px}.hero .scene .o2{width:250px;height:250px}
+.hero .scene .stk{position:absolute;left:50%;top:50%;width:196px;height:196px;margin:0;translate:-50% -50%;animation:bob 3.5s ease-in-out infinite}
+.hero .scene .chip{display:block;font-size:12px;padding:3px 12px;white-space:nowrap}
+.hero .scene .chip:nth-of-type(1){left:6%!important;right:auto!important;top:40px!important}
+.hero .scene .chip:nth-of-type(2){right:4%!important;top:232px!important}
+.hero .scene .chip:nth-of-type(3){left:8%!important;right:auto!important;top:255px!important}
+.tile i{display:inline-block;animation:wiggle 3s ease-in-out infinite}
+.who .tile:nth-child(even) i{animation-delay:1.5s}
+.price.pro{animation:glow 2.4s ease-in-out infinite}
+.js .who .rv:not(.on){translate:-46px 0}.js .three .rv:not(.on){translate:46px 0}
+}
+@keyframes bob{50%{translate:-50% calc(-50% - 9px)}}
+@keyframes wiggle{0%,70%,100%{rotate:0deg}78%{rotate:-14deg}88%{rotate:12deg}}
+@media(prefers-reduced-motion:reduce){.hero .scene .stk,.tile i,.price.pro{animation:none!important}}
+</style></head><body><section class="pg"><div class="hero"><img class="logo" src="logo_white.png"><div class="scene"><div class="o1"></div><div class="o2"></div><img class="stk" src="sticker.jpg">
+<span class="chip" style="right:66mm;top:9mm">✨ Motion</span><span class="chip y" style="right:6mm;top:76mm">🛍️ e-commerce</span><span class="chip" style="right:58mm;top:74mm">🎬 UGC</span></div>
 <div class="htx"><h1><span>Service</span> <span>montage vidéo</span> <span class="ec">(e-commerce)</span></h1><p class="t2"><span>Des vidéos qui donnent</span> <span>envie d'acheter vos produits</span></p><a class="go" href="#pack" data-goatcounter-click="montage-voir-packs">Voir les packs ⬇</a></div></div><p class="pick">Choisissez votre volume mensuel, puis votre pack. Engagement d'un mois, renouvelable.</p><div class="switch" role="group" aria-label="Nombre de vidéos par mois"><button class="pill" data-v="4">4 vidéos / mois</button><button class="pill on" data-v="8">8 vidéos / mois</button><button class="pill" data-v="12">12 vidéos / mois</button></div><div class="three" id="pack"><div class="price"><div class="t"><h2>Starter</h2></div>
 <p class="muted">Motion graphic, sans visage. Idéal pour démarrer.</p><div class="big"><b class="pv" data-p4="250" data-p8="550" data-p12="850">550</b> <span>DT / mois</span></div>
 <div class="vols"><div><span>4 vidéos</span><b>250 DT</b></div><div><span>8 vidéos</span><b>550 DT</b></div><div><span>12 vidéos</span><b>850 DT</b></div></div><hr><ul><li>Motion design produit</li><li>Sans apparition à l'écran</li><li>Vidéos d'1 min max</li></ul><a class="cta o" data-goatcounter-click="montage-whatsapp-starter" data-w4="https://wa.me/21694007271?text=Bonjour%2C%20j%27ai%20choisi%20le%20pack%20Starter%2C%204%20vid%C3%A9os%20par%20mois%20%28250%20DT%29%20pour%20le%20montage%20vid%C3%A9o%20e-commerce.%20Comment%20on%20continue%20%3F" data-w8="https://wa.me/21694007271?text=Bonjour%2C%20j%27ai%20choisi%20le%20pack%20Starter%2C%208%20vid%C3%A9os%20par%20mois%20%28550%20DT%29%20pour%20le%20montage%20vid%C3%A9o%20e-commerce.%20Comment%20on%20continue%20%3F" data-w12="https://wa.me/21694007271?text=Bonjour%2C%20j%27ai%20choisi%20le%20pack%20Starter%2C%2012%20vid%C3%A9os%20par%20mois%20%28850%20DT%29%20pour%20le%20montage%20vid%C3%A9o%20e-commerce.%20Comment%20on%20continue%20%3F" target="_blank" rel="noopener" href="https://wa.me/21694007271?text=Bonjour%2C%20j%27ai%20choisi%20le%20pack%20Starter%20pour%20le%20montage%20vid%C3%A9o%20e-commerce.%20Comment%20on%20continue%20%3F">Choisir Starter</a></div><div class="price pro"><div class="t"><h2>Growth</h2><span class="badge">Le plus demandé</span></div>
