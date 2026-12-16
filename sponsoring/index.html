@@ -10,8 +10,8 @@ p,h1,h2{margin:0}
 .pg:last-child{page-break-after:auto}
 .hero{background:#6E4FA0;border-radius:9mm;height:122mm;position:relative;color:#fff;overflow:hidden;flex:none}
 .hero .o1,.hero .o2{position:absolute;border-radius:50%;border:.6mm dashed #F5E7A1;opacity:.55}
-.o1{width:118mm;height:118mm;left:-18mm;top:14mm}
-.o2{width:88mm;height:88mm;left:-3mm;top:29mm}
+.o1{width:118mm;height:118mm;left:-14mm;top:14mm}
+.o2{width:88mm;height:88mm;left:1mm;top:29mm}
 .logo{position:absolute;right:10mm;top:8mm;width:30mm}
 .stk{position:absolute;left:6mm;top:34mm;width:78mm;height:78mm;border-radius:50%;border:2mm solid #fff}
 .chip{position:absolute;background:#fff;color:#1E1B24;border-radius:10mm;padding:1mm 4.5mm;font-weight:800;font-size:10pt}
@@ -105,6 +105,12 @@ li,.big{transform-origin:right center}
 .stk:hover{scale:1.07}
 li:hover,.big:hover{scale:1.05}
 }
+html{background:#6E4FA0}
+body{background:none}
+body::before,body::after{content:"";position:fixed;pointer-events:none}
+body::before{inset:0;background:url(bg_web.jpg) center/cover;z-index:-2}
+body::after{inset:-256px;background:url(grain.png);z-index:-1;animation:grain .5s steps(1) infinite}
+@keyframes grain{0%{translate:0 0}16%{translate:-97px 61px}33%{translate:131px -43px}50%{translate:-53px -127px}66%{translate:89px 113px}83%{translate:-151px 17px}}
 @keyframes float{50%{translate:0 -9px}}
 @keyframes spin{to{rotate:360deg}}
 @keyframes glow{50%{box-shadow:0 0 0 7px rgba(245,231,161,.45),0 0 26px #F5E7A1}}
