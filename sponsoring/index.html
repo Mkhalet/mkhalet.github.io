@@ -69,12 +69,12 @@ li::before{content:"✓";color:#6E4FA0;font-weight:800;margin-left:2mm}
 .end img{width:17mm}
 .end p{font-weight:800;font-size:13pt}
 /* cover: one centred column, tight title, button well inside the card */
-.hero .logo{right:37mm;top:7mm}
-.hero .htx{right:6mm;top:39mm;width:92mm;text-align:center}
-.hero .htx h1{font-size:45pt;line-height:.88;margin:2mm 0 2mm;color:#F5E7A1}
+.hero .logo{right:10mm;top:7mm}
+.hero .htx{right:10mm;top:41mm;width:92mm;text-align:right}
+.hero .htx h1{font-size:45pt;line-height:.76;margin:3mm 0 3mm;color:#F5E7A1}
 .hero .htx p.t1{color:#fff;font-size:13pt;line-height:1.55;margin:0 0 2mm}
 .hero .htx p.t2{color:#fff;font-size:18pt;font-weight:800;line-height:1.4;margin:0}
-.hero .htx .go{margin-top:3mm}
+.hero .htx .go{margin-top:5mm}
 
 .pg{background:#6E4FA0 url("bg.jpg") center/cover}
 .pg>div:not(.card)>h2{color:#fff;text-shadow:0 .5mm 3mm rgba(30,27,36,.55)}
@@ -115,7 +115,8 @@ li:hover,.big:hover{scale:1.05}
 html{background:#6E4FA0}
 body{background:none}
 body::before,body::after{content:"";position:fixed;pointer-events:none}
-body::before{inset:0;background:url(bg_web.jpg) center/cover;z-index:-2}
+body::before{inset:-6%;background:url(bg_web.jpg) center/100% 100%;z-index:-2;animation:drift 19s ease-in-out infinite}
+@keyframes drift{0%,100%{translate:0 2.6%;scale:1.02}25%{translate:3.7% 0;scale:1.04}50%{translate:0 -2.6%;scale:1.02}75%{translate:-3.7% 0;scale:1}}
 body::after{inset:-256px;background:url(grain.png);z-index:-1;animation:grain .5s steps(1) infinite}
 @keyframes grain{0%{translate:0 0}16%{translate:-97px 61px}33%{translate:131px -43px}50%{translate:-53px -127px}66%{translate:89px 113px}83%{translate:-151px 17px}}
 @keyframes float{50%{translate:0 -9px}}
