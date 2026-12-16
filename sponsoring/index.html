@@ -121,11 +121,8 @@ li:hover,.big:hover{scale:1.05}
 }
 html{background:#6E4FA0}
 body{background:none}
-body::before,body::after{content:"";position:fixed;pointer-events:none}
-body::before{inset:-6%;background:url(bg_web.jpg) center/100% 100%;z-index:-2;animation:drift 19s ease-in-out infinite}
-@keyframes drift{0%,100%{translate:0 2.6%;scale:1.02}25%{translate:3.7% 0;scale:1.04}50%{translate:0 -2.6%;scale:1.02}75%{translate:-3.7% 0;scale:1}}
-body::after{inset:-256px;background:url(grain.png);z-index:-1;animation:grain .5s steps(1) infinite}
-@keyframes grain{0%{translate:0 0}16%{translate:-97px 61px}33%{translate:131px -43px}50%{translate:-53px -127px}66%{translate:89px 113px}83%{translate:-151px 17px}}
+body::before{content:"";position:fixed;pointer-events:none;inset:0;background:url(room_wide.jpg) center/cover;z-index:-2}
+@media(max-aspect-ratio:1/1){body::before{background-image:url(room_tall.jpg)}}
 @keyframes float{50%{translate:0 -9px}}
 @keyframes spin{to{rotate:360deg}}
 @keyframes glow{50%{box-shadow:0 0 0 7px rgba(245,231,161,.45),0 0 26px #F5E7A1}}
@@ -170,7 +167,7 @@ h1{font-size:40px}
 <a href="https://wa.me/21694007271?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D9%86%D8%AD%D8%A8%D9%91%20%D9%86%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AB%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%80%20dossier%20de%20sponsoring" target="_blank" rel="noopener" data-goatcounter-click="sponsoring-whatsapp"><svg viewBox="0 0 24 24"><path d="M3.5 20.5 5 15.8a8.5 8.5 0 1 1 3.2 3.2z"/><path d="M9 8.5c.3-.6 1-.6 1.3 0l.8 1.8c-.6 1-.8.9-.3 1.700.8 1.200 1.700 2 2.900 2.500.6.3.9-.6 1.400-1l1.800.9c.3.600-.3 2-1.800 2-3.200 0-6.800-3.800-6.8-6.300z"/></svg><span class="lat">WhatsApp</span><small>كلّمنا ديراكت</small></a>
 <a href="https://www.tiktok.com/@mkhalet0" target="_blank" rel="noopener" data-goatcounter-click="sponsoring-tiktok"><svg viewBox="0 0 24 24"><path d="M14 3v11.500a4 4 0 1 1-4-4"/><path d="M14 3c.5 3 2.500 4.500 5 5"/></svg><span class="lat">TikTok</span><small dir="ltr">@mkhalet0</small></a>
 <a href="https://www.facebook.com/profile.php?id=61595214911787" target="_blank" rel="noopener" data-goatcounter-click="sponsoring-facebook"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.500"/><path d="M15 8h-1.500c-1 0-1.500.600-1.500 1.800V21.500M9.500 13h5"/></svg><span class="lat">Facebook</span><small>مخلّط</small></a></div></div>
-<a class="end" href="https://ig.me/m/mkhalet_" target="_blank" rel="noopener" data-goatcounter-click="sponsoring-dm"><img src="mascot.png"><p>حاضرين؟ قولّنا الملفّ لشنوّة ووقتاش تستحقّو.</p></a>
+<a class="end" href="https://ig.me/m/mkhalet_" target="_blank" rel="noopener" data-goatcounter-click="sponsoring-dm"><img src="mascot.png"><p>إنت عندك الخدمة، وأحنا نعرفو نحكيو عليها 💜</p></a>
 </section><script>
 document.documentElement.classList.add('js');
 const io=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
