@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#FF1F7D">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700&family=Readex+Pro:wght@400;600&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="lock">
 <div id="load" aria-hidden="true"><div id="loadjar"></div><p><b id="pct">0</b> %</p></div>
@@ -73,8 +73,8 @@
 </section>
 
 <section id="fruits" class="s lait" data-n="Illustrations" data-road="4,35 4,80">
-  <p class="tag">Illustrations</p><h2>Faites votre route</h2><p class="sub">Glissez jusqu’à trois fruits dans le bocal</p>
-  <div class="mix"><div id="basket"></div><div id="pot"><svg viewBox="318 165 396 703" aria-hidden="true"></svg></div><div id="tick" class="card"><p class="rl">Votre smoothie s’appelle</p><h3 id="rn"></h3><p id="rt">Le bocal est vide</p><p id="ra" dir="rtl"></p><div class="dl"><button class="b" id="wear" data-goatcounter-click="thneya-gobelet">Habiller le gobelet</button><button class="b alt" id="empty">Vider</button></div></div></div>
+  <p class="tag">Illustrations</p><h2>Faites votre route</h2><p class="sub">Glissez jusqu’à quatre fruits dans le bocal</p>
+  <div class="mix"><div id="basket"></div><div id="pot"><svg viewBox="318 165 396 703" aria-hidden="true"></svg></div><div id="tick" class="card"><p class="rl">Votre smoothie</p><h3 id="rn"></h3><p id="rt">Le bocal est vide</p><p id="ra" dir="rtl"></p><div class="dl"><button class="b" id="wear" data-goatcounter-click="thneya-gobelet">Habiller le gobelet</button><button class="b alt" id="empty">Vider</button></div></div></div>
 </section>
 
 <section id="motifs" class="s turq" data-n="Motifs" data-road="96,20 96,80">
@@ -87,11 +87,12 @@
   <p class="tag">Packaging</p><h2>Faites tourner les emballages</h2>
   <div id="three"><canvas aria-label="Emballage en 3D, glissez pour tourner"></canvas><p class="wait">On remplit le gobelet</p></div>
   <div class="ctl"><div class="chips" id="obj"></div><div class="chips fr" id="fla"></div><div class="chips" id="pm"></div></div>
+  <div class="ph"><h3>En vrai, sur le comptoir</h3><img src="boutique/img/famille.jpg" alt="Le sac, la bouteille, le bocal, le gobelet et la canette Thneya" loading="lazy" width="1800" height="1125"><img src="boutique/img/duo.jpg" alt="Le bocal, la bouteille et la canette" loading="lazy" width="1080" height="1350"><img class="w" src="boutique/img/gouts.jpg" alt="Cinq gobelets, cinq goûts" loading="lazy" width="1800" height="1000"></div>
 </section>
 
 <section id="site" class="s lait" data-n="Site web" data-road="96,25 96,80">
   <div class="two">
-    <div><p class="tag">Site web</p><h2>Le site, à essayer ici</h2><p class="txt">Ce n’est pas une image : faites défiler, choisissez un goût et commandez</p><div class="chips" id="dev"><button aria-pressed="true" data-d="tel">Téléphone</button><button aria-pressed="false" data-d="pc">Ordinateur</button></div></div>
+    <div><p class="tag">Site web</p><h2>Le site, à essayer ici</h2><p class="txt">La boutique complète, avec son panier : faites défiler, choisissez un goût et commandez</p><div class="chips" id="dev"><button aria-pressed="true" data-d="tel">Téléphone</button><button aria-pressed="false" data-d="pc">Ordinateur</button></div><p style="margin-top:22px"><a class="b" href="boutique/" data-goatcounter-click="thneya-boutique">Ouvrir en grand</a></p></div>
     <div class="devw"><div id="device" class="tel"><div class="scr" id="scr" tabindex="0" aria-label="Site Thneya"></div></div></div>
   </div>
 </section>
@@ -108,14 +109,13 @@
 </section>
 
 <section id="arrivee" class="s lait end" data-n="Kit" data-road="50,12">
-  <p class="tag">Kit de marque</p><h2>Vous êtes arrivé</h2><p class="sub">Tout ce que vous avez vu tient dans ce kit</p>
-  <div class="kit"><a class="b big" href="dl/Thneya_kit.zip" download data-goatcounter-click="thneya-kit">Prendre le kit complet</a><a class="b alt big" href="dl/Thneya_charte_graphique.pdf" download data-goatcounter-click="thneya-pdf">La version PDF</a><button class="b alt big" id="share" data-goatcounter-click="thneya-lien">Copier le lien</button></div>
+  <p class="tag">Kit de marque</p><h2>Vous êtes arrivé</h2><p class="sub">Logos, couleurs, motifs, emballages et PDF, remis au propriétaire de la marque</p>
+  <div class="kit"><button class="b big" data-mk-buy>Recevoir le kit complet</button><a class="b alt big" href="boutique/" data-goatcounter-click="thneya-boutique">Entrer dans la boutique</a><button class="b alt big" id="share" data-goatcounter-click="thneya-lien">Copier le lien</button></div>
   <div class="again" id="again" aria-hidden="true"></div>
-  <p class="foot">Thneya est un projet de branding fictif, imaginé et dessiné par <a href="https://www.mkhalet.pro/portfolio" data-goatcounter-click="thneya-mkhalet">Mkhalet</a></p>
 </section>
 </main>
 
 <nav id="nav" aria-label="Étapes de la charte"><span id="here">Départ</span><div id="track"><i id="fill"></i></div></nav>
 <div id="toast" role="status"></div>
-<script src="assets.js?v=2"></script><script src="carte.js?v=2"></script><script src="app.js?v=2"></script><script src="carte_ui.js?v=2"></script><script src="film.js?v=2"></script><script src="pack3d.js?v=2"></script>
+<script src="assets.js?v=3"></script><script src="carte.js?v=3"></script><script src="app.js?v=3"></script><script src="carte_ui.js?v=3"></script><script src="film.js?v=3"></script><script src="pack3d.js?v=3"></script><script src="mk/mkhalet.js?v=3" data-brand="Thneya" data-what="nom, logo, illustrations, emballages, film et site"></script>
 </body></html>
