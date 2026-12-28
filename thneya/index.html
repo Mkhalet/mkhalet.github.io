@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thneya, la charte graphique interactive</title>
+<meta name="description" content="Une charte graphique qui se parcourt : suivez la route, mélangez les fruits, faites tourner les emballages et emportez les fichiers.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mkhalet.github.io/thneya/">
+<meta property="og:title" content="Thneya, la charte graphique interactive"><meta property="og:description" content="Une charte graphique ne se lit plus, elle se parcourt">
+<meta property="og:image" content="https://mkhalet.github.io/thneya/og.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<script data-goatcounter="https://mkhalet.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<meta name="theme-color" content="#FF1F7D">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700&family=Readex+Pro:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body class="lock">
+<div id="load" aria-hidden="true"><div id="loadjar"></div><p><b id="pct">0</b> %</p></div>
+<svg id="road" aria-hidden="true"><path class="e"/><path class="w"/><path class="j"/><g id="roller"></g></svg>
+
+<main>
+<section id="depart" class="s pink" data-n="Départ" data-road="50,96">
+  <h1 class="sr">Thneya, charte graphique interactive</h1>
+  <button id="hero" class="plain" aria-label="Rejouer le logo"></button>
+  <p class="lead">Une charte graphique ne se lit plus,<br>elle se parcourt</p>
+  <p class="hint">Touchez le bocal, puis suivez la route</p>
+</section>
+
+<section id="idee" class="s lait" data-n="Idée" data-road="4,30 4,75">
+  <div class="two">
+    <div><h2>Tirez le fil, le logo se construit</h2>
+      <ol id="steps"><li><b>Le bocal</b>Un geste simple : on presse, on ferme, on part</li><li><b>Le paysage</b>Les fruits deviennent les collines de la Tunisie</li><li><b>La paille</b>La route traverse les fruits et monte</li><li><b>Le nom</b>Le jus coule et écrit Thneya, le chemin</li></ol>
+      <label class="rng"><span class="sr">Construire le logo</span><input id="build" type="range" min="0" max="1000" value="0"></label></div>
+    <div id="ideart" class="art"></div>
+  </div>
+</section>
+
+<section id="carte" class="s turq" data-n="Carte" data-road="50,1 50,99">
+  <div class="stg">
+    <svg id="tn" role="img" aria-label="Carte de la Tunisie, un fruit pour chaque wilaya"></svg>
+    <div class="ct"><h2>Une route, tous les fruits de Tunisie</h2>
+      <article class="card" id="stop" aria-live="polite"></article></div>
+  </div>
+</section>
+
+<section id="logo" class="s turq" data-n="Logo" data-road="96,20 96,80">
+  <h2>Cinq versions, un seul trait</h2>
+  <div id="stage" class="card"><img alt="Logo Thneya"></div>
+  <div class="ctl"><div class="chips" id="ver" role="group" aria-label="Version"></div><div class="dots" id="bgs" role="group" aria-label="Fond"></div>
+  <div class="dl"><button class="b" id="svgb">Prendre le SVG</button><button class="b alt" id="pngb">Prendre le PNG</button></div></div>
+</section>
+
+<section id="regles" class="s mango" data-n="Règles" data-road="4,25 4,80">
+  <h2>Essayez de l’abîmer</h2>
+  <div class="two w">
+    <div id="crash" class="card"><img alt=""><p id="say" aria-live="polite">Tirez un curseur, le logo revient toujours</p></div>
+    <div class="sl"><label>Écraser<input type="range" data-k="sq" min="-100" max="100" value="0"></label><label>Incliner<input type="range" data-k="ro" min="-100" max="100" value="0"></label><label>Changer la couleur<input type="range" data-k="hu" min="-100" max="100" value="0"></label></div>
+  </div>
+  <div class="card size"><div id="fit"><img alt=""></div><div><h3 id="fitn">Principale</h3><label>Réduire<input id="siz" type="range" min="34" max="640" value="640"></label><p id="fitp">Le logo change de version tout seul quand la place manque</p></div></div>
+</section>
+
+<section id="couleurs" class="s lait" data-n="Couleurs" data-road="50,8">
+  <h2>Les couches du smoothie</h2><p class="sub">Touchez une couche, son code est copié</p>
+  <div id="layers"></div>
+</section>
+
+<section id="lettres" class="s pink" data-n="Lettres" data-road="96,25 96,80">
+  <h2>Écrivez, la marque vous répond</h2>
+  <div class="card write"><div id="big" contenteditable="true" spellcheck="false" role="textbox" aria-label="Votre titre">Grenade de Gabès</div><div id="small" contenteditable="true" spellcheck="false" role="textbox" aria-label="Votre texte">Grenade, fraise et un peu d’orange, servi bien frais</div></div>
+  <div class="ctl"><div class="chips" id="ex"></div></div>
+  <div class="spec"><p><b>Baloo Bhaijaan 2</b>Titres, goûts et prix</p><p class="r"><b>Readex Pro</b>Textes, ingrédients et menus</p></div>
+</section>
+
+<section id="fruits" class="s lait" data-n="Fruits" data-road="4,35 4,80">
+  <h2>Faites votre route</h2><p class="sub">Glissez jusqu’à trois fruits dans le bocal</p>
+  <div class="mix"><div id="basket"></div><div id="pot"><svg viewBox="318 165 396 703" aria-hidden="true"></svg></div><div id="tick" class="card"><h3>Votre recette</h3><p id="rt">Le bocal est vide</p><p id="ra" dir="rtl"></p><div class="dl"><button class="b" id="wear" data-goatcounter-click="thneya-gobelet">Habiller le gobelet</button><button class="b alt" id="empty">Vider</button></div></div></div>
+</section>
+
+<section id="motifs" class="s turq" data-n="Motifs" data-road="96,20 96,80">
+  <h2>Deux motifs à régler</h2><p class="sub">Glissez dessus pour le déplacer</p>
+  <div id="pat" class="card" tabindex="0" aria-label="Aperçu du motif"></div>
+  <div class="ctl"><div class="chips" id="pk"></div><label class="in">Taille<input id="ps" type="range" min="140" max="900" value="420"></label><div class="dots" id="pb"></div><div class="dl"><button class="b" id="pd">Prendre le motif</button></div></div>
+</section>
+
+<section id="emballages" class="s mango" data-n="Emballages" data-road="4,20 4,85">
+  <h2>Faites tourner les emballages</h2>
+  <div id="three"><canvas aria-label="Emballage en 3D, glissez pour tourner"></canvas><p class="wait">On remplit le gobelet</p></div>
+  <div class="ctl"><div class="chips" id="obj"></div><div class="chips fr" id="fla"></div><div class="chips" id="pm"></div></div>
+</section>
+
+<section id="site" class="s lait" data-n="Site" data-road="96,25 96,80">
+  <div class="two">
+    <div><h2>Le site, à essayer ici</h2><p class="txt">Ce n’est pas une image : faites défiler, choisissez un goût et commandez</p><div class="chips" id="dev"><button aria-pressed="true" data-d="tel">Téléphone</button><button aria-pressed="false" data-d="pc">Ordinateur</button></div></div>
+    <div class="devw"><div id="device" class="tel"><div class="scr" id="scr" tabindex="0" aria-label="Site Thneya"></div></div></div>
+  </div>
+</section>
+
+<section id="film" class="s pink" data-n="Film" data-road="4,20 4,85">
+  <h2>Le film, dans tous les formats</h2>
+  <div id="player"><svg id="mv" role="img" aria-label="Film de la marque Thneya"></svg></div>
+  <div class="ctl film"><button class="b" id="play">Pause</button><label class="in grow"><span class="sr">Avancer dans le film</span><input id="scrub" type="range" min="0" max="1000" value="0"></label><div class="chips" id="fmt"></div></div>
+</section>
+
+<section id="table" class="s turq" data-n="Supports" data-road="96,20 96,85">
+  <h2>Tout sur la table</h2><p class="sub">Déplacez les objets, touchez la carte pour la retourner</p>
+  <div id="desk"></div>
+</section>
+
+<section id="arrivee" class="s lait end" data-n="Arrivée" data-road="50,12">
+  <h2>Vous êtes arrivé</h2><p class="sub">Tout ce que vous avez vu tient dans ce kit</p>
+  <div class="kit"><a class="b big" href="dl/Thneya_kit.zip" download data-goatcounter-click="thneya-kit">Prendre le kit complet</a><a class="b alt big" href="dl/Thneya_charte_graphique.pdf" download data-goatcounter-click="thneya-pdf">La version PDF</a><button class="b alt big" id="share" data-goatcounter-click="thneya-lien">Copier le lien</button></div>
+  <div class="again" id="again" aria-hidden="true"></div>
+  <p class="foot">Thneya est un projet de branding fictif, imaginé et dessiné par <a href="https://www.mkhalet.pro/portfolio" data-goatcounter-click="thneya-mkhalet">Mkhalet</a></p>
+</section>
+</main>
+
+<nav id="nav" aria-label="Étapes de la charte"><span id="here">Départ</span><div id="track"><i id="fill"></i></div></nav>
+<div id="toast" role="status"></div>
+<script src="assets.js?v=1"></script><script src="carte.js?v=1"></script><script src="app.js?v=1"></script><script src="carte_ui.js?v=1"></script><script src="film.js?v=1"></script><script src="pack3d.js?v=1"></script>
+</body></html>
