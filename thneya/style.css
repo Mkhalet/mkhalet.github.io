@@ -14,7 +14,7 @@ main{position:relative}
 .wv{position:absolute!important;z-index:1!important;left:0;right:0;top:-46px;height:48px;width:100%;pointer-events:none}
 .sub,.txt{font-size:clamp(18px,1.6vw,25px);margin-top:12px;max-width:34em}
 #road{position:absolute;left:0;top:0;width:100%;z-index:2;pointer-events:none;overflow:visible}
-#road path{fill:none;stroke-linecap:round;stroke-linejoin:round}#road .e{stroke:var(--p);stroke-width:calc(var(--road) + 2*var(--bw))}#road .w{stroke:#fff;stroke-width:var(--road)}#road .j{stroke:var(--k);stroke-width:calc(var(--road)*.26)}
+#road>path{fill:none;stroke-linecap:round;stroke-linejoin:round}#road .e{stroke:var(--p);stroke-width:calc(var(--road) + 2*var(--bw))}#road .w{stroke:#fff;stroke-width:var(--road)}#road .j{stroke:var(--k);stroke-width:calc(var(--road)*.26)}
 /* loader */
 #load{position:fixed;inset:0;z-index:50;background:var(--k);color:#fff;display:grid;place-content:center;justify-items:center;gap:18px;transition:transform .8s cubic-bezier(.7,0,.2,1)}#load.out{transform:translateY(-105%)}
 #loadjar{width:min(40vw,190px)}#loadjar svg{width:100%;height:auto;overflow:visible}#load p{font-size:44px;line-height:1}
@@ -41,7 +41,6 @@ input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;bor
 #hero{width:min(100%,1180px);transition:transform .3s var(--pop)}#hero:active{transform:scale(.985)}#hero svg{width:100%;height:auto;max-height:58vh;overflow:visible;margin:auto}
 .lead{font:700 clamp(24px,3vw,46px)/1.15 'Baloo Bhaijaan 2';margin-top:26px;text-wrap:balance}.hint{margin-top:12px;opacity:.95}
 .jar{transform-box:fill-box;transform-origin:50% 100%}.shake .jar{animation:sh .6s var(--out)}
-#hero .ar .jar,#hero svg.ar .jar{transform-origin:initial}
 @keyframes sh{20%{transform:scale(1.06,.92)}45%{transform:scale(.95,1.07)}70%{transform:scale(1.02,.98)}}
 /* idea */
 #steps{list-style:none;margin:26px 0 18px;display:grid;gap:8px}#steps li{padding:10px 20px;border:var(--bw) solid transparent;border-radius:24px;opacity:.55;transition:.35s var(--out)}#steps b{display:block;font-size:1.45em;line-height:1.2}#steps .on{opacity:1;background:#fff;border-color:var(--p)}
@@ -103,3 +102,23 @@ input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;bor
 /* mini shop: where the fruit comes from */
 .mp{background:var(--tc);border-block:4px solid var(--p);padding:20px 16px;text-align:center}.mp h4{font:700 28px/1.05 'Baloo Bhaijaan 2'}.mp p{font-size:15px;line-height:1.3;margin-top:4px}.mpm{position:relative;width:min(100%,250px);margin:12px auto 0}.mpm svg{width:100%;height:auto;overflow:visible}.mpm button{position:absolute;width:62px;height:62px;margin:-31px 0 0 -31px;background:none;border:0;transition:transform .3s var(--pop)}.mpm button img{width:100%}.mpm button[aria-pressed=true]{transform:scale(1.35)}.mpt{min-height:3.2em;font:700 20px/1.25 'Baloo Bhaijaan 2';margin-top:10px}.mpt small{display:block;font:400 15px/1.3 'Readex Pro'}
 @container(min-width:520px){.mp{display:grid;grid-template-columns:1fr 230px;column-gap:30px;align-items:center;text-align:left;padding:24px 40px}.mpm{grid-column:2;grid-row:1/4;margin:0}.mp h4{font-size:40px;align-self:end}.mpt{align-self:start}}
+
+/* the text shows that it can be typed */
+.write{cursor:text}#big:not(:focus):after{content:"";display:inline-block;width:.07em;height:.82em;margin-inline-start:.06em;vertical-align:-.08em;border-radius:9px;background:var(--t);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+#small:empty:before{content:"Et un petit texte ici";opacity:.45}.b.mine{background:var(--m);color:var(--p)}
+
+/* the logo waits to be completed */
+.gh{opacity:.75;transition:opacity .5s}.pour .gh{opacity:0;transition-delay:1.9s}#hero.idle .jar{animation:nud 2.4s var(--out) infinite}@keyframes nud{0%,55%,100%{transform:none}65%{transform:scale(1.05,.94)}78%{transform:scale(.97,1.04)}88%{transform:scale(1.01,.99)}}
+#build.call::-webkit-slider-thumb{animation:tir 1.5s ease-in-out infinite}#build.call::-moz-range-thumb{animation:tir 1.5s ease-in-out infinite}@keyframes tir{50%{transform:translateX(16px)}}
+
+/* the usual name of each chapter, above its title */
+.tag{width:max-content;max-width:100%;background:#fff;color:var(--p);border:4px solid var(--p);border-radius:99px;padding:.22em .9em .12em;margin-bottom:14px;font:700 clamp(17px,1.3vw,22px)/1.3 'Baloo Bhaijaan 2'}
+.end .tag{margin-inline:auto}#couleurs .tag{margin-left:var(--gut)}
+@media(max-width:820px){.tag{margin-bottom:10px;border-width:3px}#idee .tag{margin-bottom:-12px}.ct .tag{margin:26px 0 0 14px;transition:opacity .3s}.ct h2{margin-top:8px}#carte.go .ct .tag{opacity:0}.ct{justify-content:flex-start}#stop{margin-top:auto}#here{min-width:6.4em;font-size:17px}}
+
+/* map: names, and the jar that receives the fruit of each town */
+#tn .fr{transform:scale(.8);opacity:.38;transition:transform .5s var(--pop),opacity .3s}#tn .fr.on{transform:none;opacity:1}#tn .fr.cur{transform:scale(0);opacity:0}
+#tn .lb{opacity:.6;transition:opacity .3s;pointer-events:none}#tn .lb.on{opacity:1}#tn.far .lb{opacity:0}#tn .lb text{paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round}#tn .v{font:700 23px 'Baloo Bhaijaan 2';fill:var(--p)}#tn .q{font:600 15.5px 'Readex Pro';fill:#D9005F}
+.jr.in .ic{animation:drp .6s cubic-bezier(.3,1.4,.6,1)}.jr.in .j-lid{animation:hop .55s ease-out}@keyframes drp{from{transform:translateY(-560px)}}@keyframes hop{35%{transform:translateY(-120px)}}
+#tick .rl{font-size:.95em}#rn{font-size:clamp(34px,3.4vw,56px);line-height:1.1;display:flex;flex-wrap:wrap;gap:0 .4em;align-items:baseline}#rn span{color:#D9005F}
+@media(max-width:820px){#rn{font-size:27px}}
